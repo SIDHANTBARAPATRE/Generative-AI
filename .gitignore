@@ -7,3 +7,7 @@ venv/
 3-Building AI Agent with LangGraph\.env
 4-END TO END Q&A CHATBOTS\.env
 5-Rag Document Q and A\.env
+6-Conversational Q and A chatbot with message history\.env
+7- Search Engine With LangChain tools and Agents\.env
+8-Text Summerization with Langchain\.env
+9-math problem solver.env
