@@ -1,0 +1,29 @@
+[project]
+name = "11-astra-db"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "SIDHANTBARAPATRE", email = "sidhantbarapatre12@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=0.3",
+    "langchain-astradb>=0.5",
+    "langchain-core>=0.3",
+    "langchain-openai>=0.2",
+    "langchain-text-splitters>=0.3",
+    "pypdf>=5.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+11-astra-db = "_11_astra_db:main"
+
+[tool.uv.build-backend]
+module-name = "_11_astra_db"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
